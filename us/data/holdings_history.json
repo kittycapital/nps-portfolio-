@@ -1,12 +1,5 @@
 [
   {
-    "period": "2023-09-30",
-    "filing_date": "2023-11-15",
-    "total_value": 62492700243,
-    "total_positions": 513,
-    "top50_value": 35042724801
-  },
-  {
     "period": "2023-12-31",
     "filing_date": "2024-02-07",
     "total_value": 71811256459,
@@ -82,5 +75,12 @@
     "total_value": 155079663358,
     "total_positions": 546,
     "top50_value": 96900446193
+  },
+  {
+    "period": "2026-09-30",
+    "filing_date": "2026-11-12",
+    "total_value": 158738850567,
+    "total_positions": 547,
+    "top50_value": 100731743237
   }
 ]

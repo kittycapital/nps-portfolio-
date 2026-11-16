@@ -1,7 +1,7 @@
 {
-  "filing_date": "2026-05-12",
-  "period": "2026-03-31",
-  "total_value": 131679039771,
+  "filing_date": "2026-08-13",
+  "period": "2026-06-30",
+  "total_value": 155079663358,
   "top50": [
     {
       "rank": 1,
@@ -9,9 +9,9 @@
       "ticker": "NVDA",
       "cusip": "67066G104",
       "sector": "Information Technology",
-      "shares": 51274183,
-      "value": 8942217515,
-      "weight": 6.79
+      "shares": 50834621,
+      "value": 10171499316,
+      "weight": 6.56
     },
     {
       "rank": 2,
@@ -19,9 +19,9 @@
       "ticker": "AAPL",
       "cusip": "037833100",
       "sector": "Information Technology",
-      "shares": 31019702,
-      "value": 7872490171,
-      "weight": 5.98
+      "shares": 31517924,
+      "value": 9120026489,
+      "weight": 5.88
     },
     {
       "rank": 3,
@@ -29,9 +29,9 @@
       "ticker": "GOOGL",
       "cusip": "02079K107",
       "sector": "Information Technology",
-      "shares": 23406189,
-      "value": 6723254740,
-      "weight": 5.11
+      "shares": 23648987,
+      "value": 8408813697,
+      "weight": 5.42
     },
     {
       "rank": 4,
@@ -39,9 +39,9 @@
       "ticker": "MSFT",
       "cusip": "594918104",
       "sector": "Information Technology",
-      "shares": 14917409,
-      "value": 5521977290,
-      "weight": 4.19
+      "shares": 15239745,
+      "value": 5684729680,
+      "weight": 3.67
     },
     {
       "rank": 5,
@@ -49,79 +49,79 @@
       "ticker": "AMZN",
       "cusip": "023135106",
       "sector": "Consumer Discretionary",
-      "shares": 20442324,
-      "value": 4257522819,
-      "weight": 3.23
+      "shares": 20970745,
+      "value": 4998167363,
+      "weight": 3.22
     },
     {
       "rank": 6,
+      "name": "BROADCOM INC",
+      "ticker": "AVGO",
+      "cusip": "11135F101",
+      "sector": "Information Technology",
+      "shares": 9612865,
+      "value": 3631259754,
+      "weight": 2.34
+    },
+    {
+      "rank": 7,
       "name": "INVESCO EXCH TRADED FD TR II",
       "ticker": "",
       "cusip": "46138E461",
       "sector": "Other",
       "shares": 47382366,
-      "value": 3087908792,
-      "weight": 2.35
-    },
-    {
-      "rank": 7,
-      "name": "BROADCOM INC",
-      "ticker": "AVGO",
-      "cusip": "11135F101",
-      "sector": "Information Technology",
-      "shares": 9382706,
-      "value": 2904041334,
-      "weight": 2.21
+      "value": 3546096271,
+      "weight": 2.29
     },
     {
       "rank": 8,
+      "name": "MICRON TECHNOLOGY INC",
+      "ticker": "",
+      "cusip": "595112103",
+      "sector": "Other",
+      "shares": 2886160,
+      "value": 3331465626,
+      "weight": 2.15
+    },
+    {
+      "rank": 9,
       "name": "ISHARES TR",
       "ticker": "",
       "cusip": "464287200",
       "sector": "Other",
       "shares": 4119355,
-      "value": 2690803880,
-      "weight": 2.04
+      "value": 3084943766,
+      "weight": 1.99
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "META PLATFORMS INC",
       "ticker": "META",
       "cusip": "30303M102",
       "sector": "Communication Services",
-      "shares": 4695451,
-      "value": 2686408381,
-      "weight": 2.04
+      "shares": 4850873,
+      "value": 2732448252,
+      "weight": 1.76
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "TESLA INC",
       "ticker": "TSLA",
       "cusip": "88160R101",
       "sector": "Consumer Discretionary",
-      "shares": 5890660,
-      "value": 2189852855,
-      "weight": 1.66
-    },
-    {
-      "rank": 11,
-      "name": "JPMORGAN CHASE & CO",
-      "ticker": "JPM",
-      "cusip": "46625H100",
-      "sector": "Financials",
-      "shares": 5513297,
-      "value": 1621791446,
-      "weight": 1.23
+      "shares": 6022001,
+      "value": 2532853621,
+      "weight": 1.63
     },
     {
       "rank": 12,
-      "name": "EXXON MOBIL CORP",
-      "ticker": "XOM",
-      "cusip": "30231G102",
-      "sector": "Energy",
-      "shares": 9497753,
-      "value": 1611388774,
-      "weight": 1.22
+      "name": "ADVANCED MICRO DEVICES INC",
+      "ticker": "AMD",
+      "cusip": "007903107",
+      "sector": "Information Technology",
+      "shares": 3600765,
+      "value": 2091720396,
+      "weight": 1.35
     },
     {
       "rank": 13,
@@ -129,379 +129,379 @@
       "ticker": "LLY",
       "cusip": "532457108",
       "sector": "Health Care",
-      "shares": 1661226,
-      "value": 1527945838,
-      "weight": 1.16
+      "shares": 1682782,
+      "value": 2018379214,
+      "weight": 1.3
     },
     {
       "rank": 14,
-      "name": "BERKSHIRE HATHAWAY INC DEL",
-      "ticker": "BRK-B",
-      "cusip": "084670702",
+      "name": "JPMORGAN CHASE & CO",
+      "ticker": "JPM",
+      "cusip": "46625H100",
       "sector": "Financials",
-      "shares": 2732608,
-      "value": 1309465754,
-      "weight": 0.99
+      "shares": 5549588,
+      "value": 1816546640,
+      "weight": 1.17
     },
     {
       "rank": 15,
-      "name": "JOHNSON & JOHNSON",
-      "ticker": "JNJ",
-      "cusip": "478160104",
-      "sector": "Health Care",
-      "shares": 5159484,
-      "value": 1261184269,
-      "weight": 0.96
-    },
-    {
-      "rank": 16,
-      "name": "WALMART INC",
-      "ticker": "WMT",
-      "cusip": "931142103",
-      "sector": "Consumer Staples",
-      "shares": 9969043,
-      "value": 1238952664,
-      "weight": 0.94
-    },
-    {
-      "rank": 17,
-      "name": "T ROWE PRICE ETF INC",
-      "ticker": "",
-      "cusip": "87283Q305",
-      "sector": "Other",
-      "shares": 28090469,
-      "value": 1152845743,
-      "weight": 0.88
-    },
-    {
-      "rank": 18,
-      "name": "VISA INC",
-      "ticker": "V",
-      "cusip": "92826C839",
-      "sector": "Financials",
-      "shares": 3398829,
-      "value": 1027262077,
-      "weight": 0.78
-    },
-    {
-      "rank": 19,
-      "name": "MICRON TECHNOLOGY INC",
-      "ticker": "",
-      "cusip": "595112103",
-      "sector": "Other",
-      "shares": 2876052,
-      "value": 971645408,
-      "weight": 0.74
-    },
-    {
-      "rank": 20,
-      "name": "COSTCO WHOLESALE CORPORATION",
-      "ticker": "COST",
-      "cusip": "22160K105",
-      "sector": "Consumer Staples",
-      "shares": 933576,
-      "value": 930243134,
-      "weight": 0.71
-    },
-    {
-      "rank": 21,
-      "name": "CHEVRON CORPORATION",
-      "ticker": "CVX",
-      "cusip": "166764100",
-      "sector": "Energy",
-      "shares": 4479333,
-      "value": 926773998,
-      "weight": 0.7
-    },
-    {
-      "rank": 22,
-      "name": "NETFLIX INC.",
-      "ticker": "NFLX",
-      "cusip": "64110L106",
-      "sector": "Communication Services",
-      "shares": 9455919,
-      "value": 909186612,
-      "weight": 0.69
-    },
-    {
-      "rank": 23,
-      "name": "MASTERCARD INCORPORATED",
-      "ticker": "MA",
-      "cusip": "57636Q104",
-      "sector": "Financials",
-      "shares": 1721463,
-      "value": 860146203,
-      "weight": 0.65
-    },
-    {
-      "rank": 24,
-      "name": "ABBVIE INC",
-      "ticker": "ABBV",
-      "cusip": "00287Y109",
-      "sector": "Health Care",
-      "shares": 3949697,
-      "value": 859019601,
-      "weight": 0.65
-    },
-    {
-      "rank": 25,
-      "name": "PROCTER & GAMBLE CO",
-      "ticker": "PG",
-      "cusip": "742718109",
-      "sector": "Consumer Staples",
-      "shares": 5471690,
-      "value": 790330904,
-      "weight": 0.6
-    },
-    {
-      "rank": 26,
-      "name": "PALANTIR TECHNOLOGIES INC",
-      "ticker": "",
-      "cusip": "69608A108",
-      "sector": "Other",
-      "shares": 5184024,
-      "value": 758319031,
-      "weight": 0.58
-    },
-    {
-      "rank": 27,
-      "name": "BANK AMERICA CORP",
-      "ticker": "",
-      "cusip": "060505104",
-      "sector": "Other",
-      "shares": 15490057,
-      "value": 755140279,
-      "weight": 0.57
-    },
-    {
-      "rank": 28,
-      "name": "CISCO SYS INC",
-      "ticker": "",
-      "cusip": "17275R102",
-      "sector": "Other",
-      "shares": 9622922,
-      "value": 746642518,
-      "weight": 0.57
-    },
-    {
-      "rank": 29,
-      "name": "ADVANCED MICRO DEVICES INC",
-      "ticker": "AMD",
-      "cusip": "007903107",
-      "sector": "Information Technology",
-      "shares": 3551712,
-      "value": 722524772,
-      "weight": 0.55
-    },
-    {
-      "rank": 30,
-      "name": "HOME DEPOT INC",
-      "ticker": "HD",
-      "cusip": "437076102",
-      "sector": "Consumer Discretionary",
-      "shares": 2189543,
-      "value": 720118797,
-      "weight": 0.55
-    },
-    {
-      "rank": 31,
       "name": "LAM RESEARCH CORP",
       "ticker": "",
       "cusip": "512807306",
       "sector": "Other",
-      "shares": 3364610,
-      "value": 718882573,
-      "weight": 0.55
+      "shares": 3362878,
+      "value": 1457235924,
+      "weight": 0.94
     },
     {
-      "rank": 32,
-      "name": "COCA COLA CO",
-      "ticker": "KO",
-      "cusip": "191216100",
-      "sector": "Consumer Staples",
-      "shares": 9287778,
-      "value": 706335517,
-      "weight": 0.54
-    },
-    {
-      "rank": 33,
-      "name": "CATERPILLAR INC",
-      "ticker": "CAT",
-      "cusip": "149123101",
-      "sector": "Other",
-      "shares": 988716,
-      "value": 700465737,
-      "weight": 0.53
-    },
-    {
-      "rank": 34,
-      "name": "MERCK & CO INC",
-      "ticker": "MRK",
-      "cusip": "58933Y105",
-      "sector": "Health Care",
-      "shares": 5762086,
-      "value": 693121325,
-      "weight": 0.53
-    },
-    {
-      "rank": 35,
-      "name": "GE AEROSPACE",
-      "ticker": "",
-      "cusip": "369604301",
-      "sector": "Other",
-      "shares": 2390708,
-      "value": 678411209,
-      "weight": 0.52
-    },
-    {
-      "rank": 36,
+      "rank": 16,
       "name": "APPLIED MATLS INC",
       "ticker": "",
       "cusip": "038222105",
       "sector": "Other",
-      "shares": 1952288,
-      "value": 667272516,
-      "weight": 0.51
+      "shares": 1962051,
+      "value": 1418562873,
+      "weight": 0.91
+    },
+    {
+      "rank": 17,
+      "name": "BERKSHIRE HATHAWAY INC DEL",
+      "ticker": "BRK-B",
+      "cusip": "084670702",
+      "sector": "Financials",
+      "shares": 2804925,
+      "value": 1403556421,
+      "weight": 0.91
+    },
+    {
+      "rank": 18,
+      "name": "INTEL CORP",
+      "ticker": "INTC",
+      "cusip": "458140100",
+      "sector": "Information Technology",
+      "shares": 9999492,
+      "value": 1396229068,
+      "weight": 0.9
+    },
+    {
+      "rank": 19,
+      "name": "T ROWE PRICE EXCHANGE-TRADED",
+      "ticker": "",
+      "cusip": "87283Q305",
+      "sector": "Other",
+      "shares": 28090469,
+      "value": 1342288668,
+      "weight": 0.87
+    },
+    {
+      "rank": 20,
+      "name": "JOHNSON & JOHNSON",
+      "ticker": "JNJ",
+      "cusip": "478160104",
+      "sector": "Health Care",
+      "shares": 5226968,
+      "value": 1327493063,
+      "weight": 0.86
+    },
+    {
+      "rank": 21,
+      "name": "EXXON MOBIL CORP",
+      "ticker": "XOM",
+      "cusip": "30231G102",
+      "sector": "Energy",
+      "shares": 9664021,
+      "value": 1321264951,
+      "weight": 0.85
+    },
+    {
+      "rank": 22,
+      "name": "VISA INC",
+      "ticker": "V",
+      "cusip": "92826C839",
+      "sector": "Financials",
+      "shares": 3456128,
+      "value": 1185762956,
+      "weight": 0.76
+    },
+    {
+      "rank": 23,
+      "name": "WALMART INC",
+      "ticker": "WMT",
+      "cusip": "931142103",
+      "sector": "Consumer Staples",
+      "shares": 10314166,
+      "value": 1168182441,
+      "weight": 0.75
+    },
+    {
+      "rank": 24,
+      "name": "CISCO SYS INC",
+      "ticker": "",
+      "cusip": "17275R102",
+      "sector": "Other",
+      "shares": 9713396,
+      "value": 1140935494,
+      "weight": 0.74
+    },
+    {
+      "rank": 25,
+      "name": "KLA CORP",
+      "ticker": "",
+      "cusip": "482480100",
+      "sector": "Other",
+      "shares": 3634859,
+      "value": 1096673309,
+      "weight": 0.71
+    },
+    {
+      "rank": 26,
+      "name": "CATERPILLAR INC",
+      "ticker": "CAT",
+      "cusip": "149123101",
+      "sector": "Other",
+      "shares": 1010122,
+      "value": 1075678918,
+      "weight": 0.69
+    },
+    {
+      "rank": 27,
+      "name": "ABBVIE INC",
+      "ticker": "ABBV",
+      "cusip": "00287Y109",
+      "sector": "Health Care",
+      "shares": 4009573,
+      "value": 1008968950,
+      "weight": 0.65
+    },
+    {
+      "rank": 28,
+      "name": "GE AEROSPACE",
+      "ticker": "",
+      "cusip": "369604301",
+      "sector": "Other",
+      "shares": 2436124,
+      "value": 910452623,
+      "weight": 0.59
+    },
+    {
+      "rank": 29,
+      "name": "COSTCO WHOLESALE CORPORATION",
+      "ticker": "COST",
+      "cusip": "22160K105",
+      "sector": "Consumer Staples",
+      "shares": 966727,
+      "value": 904344107,
+      "weight": 0.58
+    },
+    {
+      "rank": 30,
+      "name": "MASTERCARD INCORPORATED",
+      "ticker": "MA",
+      "cusip": "57636Q104",
+      "sector": "Financials",
+      "shares": 1727014,
+      "value": 886994390,
+      "weight": 0.57
+    },
+    {
+      "rank": 31,
+      "name": "BANK OF AMER CORP",
+      "ticker": "",
+      "cusip": "060505104",
+      "sector": "Other",
+      "shares": 15536432,
+      "value": 885265895,
+      "weight": 0.57
+    },
+    {
+      "rank": 32,
+      "name": "WESTERN DIGITAL CORP",
+      "ticker": "",
+      "cusip": "958102105",
+      "sector": "Other",
+      "shares": 1380902,
+      "value": 882009725,
+      "weight": 0.57
+    },
+    {
+      "rank": 33,
+      "name": "MARVELL TECHNOLOGY INC",
+      "ticker": "",
+      "cusip": "573874104",
+      "sector": "Other",
+      "shares": 2796524,
+      "value": 833056534,
+      "weight": 0.54
+    },
+    {
+      "rank": 34,
+      "name": "PROCTER & GAMBLE CO",
+      "ticker": "PG",
+      "cusip": "742718109",
+      "sector": "Consumer Staples",
+      "shares": 5639311,
+      "value": 826948565,
+      "weight": 0.53
+    },
+    {
+      "rank": 35,
+      "name": "UNITEDHEALTH GROUP INC",
+      "ticker": "UNH",
+      "cusip": "91324P102",
+      "sector": "Health Care",
+      "shares": 1970332,
+      "value": 818929089,
+      "weight": 0.53
+    },
+    {
+      "rank": 36,
+      "name": "SEAGATE TECHNOLOGY HLDNGS PL",
+      "ticker": "",
+      "cusip": "G7997R103",
+      "sector": "Other",
+      "shares": 834705,
+      "value": 805490325,
+      "weight": 0.52
     },
     {
       "rank": 37,
+      "name": "HOME DEPOT INC",
+      "ticker": "HD",
+      "cusip": "437076102",
+      "sector": "Consumer Discretionary",
+      "shares": 2243280,
+      "value": 791159990,
+      "weight": 0.51
+    },
+    {
+      "rank": 38,
+      "name": "COCA COLA CO",
+      "ticker": "KO",
+      "cusip": "191216100",
+      "sector": "Consumer Staples",
+      "shares": 9350248,
+      "value": 759894655,
+      "weight": 0.49
+    },
+    {
+      "rank": 39,
+      "name": "CHEVRON CORPORATION",
+      "ticker": "CVX",
+      "cusip": "166764100",
+      "sector": "Energy",
+      "shares": 4525852,
+      "value": 750205228,
+      "weight": 0.48
+    },
+    {
+      "rank": 40,
+      "name": "MERCK & CO INC",
+      "ticker": "MRK",
+      "cusip": "58933Y105",
+      "sector": "Health Care",
+      "shares": 5791782,
+      "value": 744243987,
+      "weight": 0.48
+    },
+    {
+      "rank": 41,
+      "name": "NETFLIX INC.",
+      "ticker": "NFLX",
+      "cusip": "64110L106",
+      "sector": "Communication Services",
+      "shares": 9718007,
+      "value": 693865700,
+      "weight": 0.45
+    },
+    {
+      "rank": 42,
+      "name": "GOLDMAN SACHS GROUP INC",
+      "ticker": "",
+      "cusip": "38141G104",
+      "sector": "Other",
+      "shares": 670463,
+      "value": 678086164,
+      "weight": 0.44
+    },
+    {
+      "rank": 43,
       "name": "PHILIP MORRIS INTL INC",
       "ticker": "",
       "cusip": "718172109",
       "sector": "Other",
-      "shares": 3612916,
-      "value": 597359531,
-      "weight": 0.45
-    },
-    {
-      "rank": 38,
-      "name": "LINDE PLC",
-      "ticker": "LIN",
-      "cusip": "G54950103",
-      "sector": "Materials",
-      "shares": 1199655,
-      "value": 594740963,
-      "weight": 0.45
-    },
-    {
-      "rank": 39,
-      "name": "WELLS FARGO & CO",
-      "ticker": "WFC",
-      "cusip": "949746101",
-      "sector": "Financials",
-      "shares": 7322564,
-      "value": 582949320,
+      "shares": 3732937,
+      "value": 675325633,
       "weight": 0.44
     },
     {
-      "rank": 40,
+      "rank": 44,
       "name": "HARBOR ETF TRUST",
       "ticker": "",
       "cusip": "41151J745",
       "sector": "Other",
       "shares": 24565625,
-      "value": 577046531,
-      "weight": 0.44
-    },
-    {
-      "rank": 41,
-      "name": "GOLDMAN SACHS GROUP INC",
-      "ticker": "",
-      "cusip": "38141G104",
-      "sector": "Other",
-      "shares": 674837,
-      "value": 570905354,
+      "value": 668030237,
       "weight": 0.43
     },
     {
-      "rank": 42,
-      "name": "ORACLE CORP",
-      "ticker": "ORCL",
-      "cusip": "68389X105",
-      "sector": "Information Technology",
-      "shares": 3774444,
-      "value": 555258457,
-      "weight": 0.42
+      "rank": 45,
+      "name": "PALO ALTO NETWORKS INC",
+      "ticker": "",
+      "cusip": "697435105",
+      "sector": "Other",
+      "shares": 1955902,
+      "value": 667001700,
+      "weight": 0.43
     },
     {
-      "rank": 43,
+      "rank": 46,
+      "name": "GE VERNOVA INC",
+      "ticker": "",
+      "cusip": "36828A101",
+      "sector": "Other",
+      "shares": 564585,
+      "value": 663308333,
+      "weight": 0.43
+    },
+    {
+      "rank": 47,
       "name": "INTERNATIONAL BUSINESS MACHS",
       "ticker": "",
       "cusip": "459200101",
       "sector": "Other",
-      "shares": 2285117,
-      "value": 553889510,
-      "weight": 0.42
+      "shares": 2349975,
+      "value": 660836470,
+      "weight": 0.43
     },
     {
-      "rank": 44,
-      "name": "RTX CORPORATION",
+      "rank": 48,
+      "name": "TEXAS INSTRS INC",
       "ticker": "",
-      "cusip": "75513E101",
+      "cusip": "882508104",
       "sector": "Other",
-      "shares": 2827989,
-      "value": 545519078,
+      "shares": 2120680,
+      "value": 632111088,
       "weight": 0.41
     },
     {
-      "rank": 45,
-      "name": "KLA CORP",
-      "ticker": "",
-      "cusip": "482480100",
-      "sector": "Other",
-      "shares": 363701,
-      "value": 535516989,
-      "weight": 0.41
-    },
-    {
-      "rank": 46,
+      "rank": 49,
       "name": "ADVISORS INNER CIRCLE FD",
       "ticker": "",
       "cusip": "0075W0155",
       "sector": "Other",
       "shares": 18162000,
-      "value": 532052158,
+      "value": 627384496,
       "weight": 0.4
-    },
-    {
-      "rank": 47,
-      "name": "VERIZON COMMUNICATIONS INC",
-      "ticker": "VZ",
-      "cusip": "92343V104",
-      "sector": "Communication Services",
-      "shares": 10585296,
-      "value": 531381859,
-      "weight": 0.4
-    },
-    {
-      "rank": 48,
-      "name": "UNITEDHEALTH GROUP INC",
-      "ticker": "UNH",
-      "cusip": "91324P102",
-      "sector": "Health Care",
-      "shares": 1947305,
-      "value": 526921260,
-      "weight": 0.4
-    },
-    {
-      "rank": 49,
-      "name": "AT&T INC",
-      "ticker": "T",
-      "cusip": "00206R102",
-      "sector": "Communication Services",
-      "shares": 17404803,
-      "value": 504565239,
-      "weight": 0.38
     },
     {
       "rank": 50,
-      "name": "MCDONALDS CORP",
-      "ticker": "MCD",
-      "cusip": "580135101",
-      "sector": "Consumer Discretionary",
-      "shares": 1615265,
-      "value": 502008209,
-      "weight": 0.38
+      "name": "LINDE PLC",
+      "ticker": "LIN",
+      "cusip": "G54950103",
+      "sector": "Materials",
+      "shares": 1201908,
+      "value": 623718138,
+      "weight": 0.4
     }
   ]
 }
